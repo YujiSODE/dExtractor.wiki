@@ -32,7 +32,8 @@ User Interface of "dExtractor.tcl".
 - `@graph ?dx? ?min? ?char?`  
   It makes a graph as ASCII art.  
   A block is a unit for dealing with data frequency  
-  - `$dx`: a number \(`!\$dx<1`\) that represents a value which is equivalent to a block in a graph; `1` is default value
+  - `$dx`: a number \(`!\$dx<1`\) that represents a value which is equivalent to a block  
+    in a graph; `1` is default value
   - `$min`: the least value \(`!\$min<0`\) to show in a graph; `0` is default value
   - `$char`: a character that is used as a block in a graph; "\#" is default value  
 
