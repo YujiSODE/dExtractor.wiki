@@ -11,6 +11,7 @@ ______
 It requires Tcl 8.6+.
 - Tools: `dExtractor.tcl`
 - User interface: `dExtractorUI.tcl`
+
 This program consists of two namespaces: `::dEx` and `::dEx_UI`
 
 # Contents
