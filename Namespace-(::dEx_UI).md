@@ -37,8 +37,8 @@ User Interface of "dExtractor.tcl".
   - `$char`: a character that is used as a block in a graph; "\#" is default value  
 
 - `@title TITLE`  
-  it sets data title.  
+  It sets data title.  
   - `$TITLE`: new title name  
 
 - `@output_help`  
-  it shows a help of output.
+  It shows a help of output.
