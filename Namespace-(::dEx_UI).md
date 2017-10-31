@@ -4,6 +4,8 @@ User Interface of "dExtractor.tcl".
 - `$idx`: array index
 
 ### Commands
+Any inputs are added into raw data list, excluding command beginning with "@".
+
 - `@help`  
   It shows help.  
 
