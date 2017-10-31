@@ -1,0 +1,13 @@
+Welcome to the dExtractor wiki!
+# dExtractor
+Simple data extraction tool.  
+https://github.com/YujiSODE/dExtractor  
+
+>Copyright (c) 2017 Yuji SODE \<yuji.sode@gmail.com\>  
+>This software is released under the MIT License.  
+>See LICENSE or http://opensource.org/licenses/mit-license.php
+______
+## Script
+It requires Tcl 8.6+.
+- Tools: `dExtractor.tcl`
+- User interface: `dExtractorUI.tcl`
