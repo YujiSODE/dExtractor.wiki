@@ -1,5 +1,7 @@
 ## Details in namespace \(`::dEx`\)
-**Main procedures**
+### Variables
+
+### Main procedures
 - `reset;`  
 it resets internal parameters
 
