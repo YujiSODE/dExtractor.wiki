@@ -41,4 +41,38 @@ User Interface of "dExtractor.tcl".
   - `$TITLE`: new title name  
 
 - `@output_help`  
-  It shows a help of output.
+  It shows a help of output.  
+
+- `@output_DATA filePath ?char? ?encoding?`  
+  It outputs raw data list.  
+  - `$filePath`: file path of file to output
+  - `$char`: separating characters; tab character is default value
+  - `$encoding`: encoding name  
+
+- `@output_FILES filePath ?char? ?encoding?`  
+  It outputs filename list.  
+  - `$filePath`: file path of file to output
+  - `$char`: separating characters; tab character is default value
+  - `$encoding`: encoding name  
+
+- `@output_elements filePath ?char? ?encoding?`  
+  It outputs elements list in a counted array.  
+  - `$filePath`: file path of file to output
+  - `$char`: separating characters; tab character is default value
+  - `$encoding`: encoding name  
+
+- `@output_table filePath ?char? ?encoding?`  
+  It outputs a graph table.  
+  - `$filePath`: file path of file to output
+  - `$char`: separating characters; tab character is default value
+  - `$encoding`: encoding name  
+
+- `@output_GRAPH filePath ?encoding?`  
+  It outputs graph result as ASCII art.  
+  - `$filePath`: file path of file to output
+  - `$encoding`: encoding name  
+
+- `@log filePath ?encoding?`  
+  It outputs log of the current values as tcl script.  
+  - `$filePath`: file path of file to output
+  - `$encoding`: encoding name
