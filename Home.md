@@ -16,3 +16,4 @@ This program consists of two namespaces: `::dEx` and `::dEx_UI`
 
 # Contents
 ## 1. [namespace \(::dEx\)](https://github.com/YujiSODE/dExtractor/wiki/namespace-(::dEx)#details-in-namespace-dex)
+## 2. [namespace \(::dEx_UI\)](https://github.com/YujiSODE/dExtractor/wiki/Namespace-(::dEx_UI)#details-in-namespace-dex_ui)
