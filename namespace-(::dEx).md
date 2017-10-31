@@ -1,4 +1,5 @@
 ## Details in namespace \(`::dEx`\)
+Data extraction tools.
 ### Variables
 - `$TITLE`: a title of data set
 - `$FILES`: a list of input filenames
