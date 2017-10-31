@@ -12,7 +12,8 @@ It requires Tcl 8.6+.
 - Tools: `dExtractor.tcl`
 - User interface: `dExtractorUI.tcl`
 
-This program consists of two namespaces: `::dEx` and `::dEx_UI`
+This program consists of two namespaces: `::dEx` and `::dEx_UI`  
+These two files \(`dExtractor.tcl` and `dExtractorUI.tcl`\) should be placed under the same directory.
 
 # Contents
 ## 1. [namespace \(::dEx\)](https://github.com/YujiSODE/dExtractor/wiki/namespace-(::dEx)#details-in-namespace-dex)
