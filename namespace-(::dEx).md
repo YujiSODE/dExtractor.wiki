@@ -1,5 +1,11 @@
 ## Details in namespace \(`::dEx`\)
 ### Variables
+- `$TITLE`: a title of data set
+- `$FILES`: a list of input filenames
+- `$DATA`: a list of raw data
+- `$GRAPH`: a list of graph parts
+- `$V`: an array of counted data; element names in this array are encoded with base64
+- `$NUM`: boolean \(`0|1`\) that indicates if it regards data as numerical data; 0 is default value
 
 ### Main procedures
 - `reset;`  
