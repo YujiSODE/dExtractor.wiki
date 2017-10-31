@@ -11,3 +11,6 @@ ______
 It requires Tcl 8.6+.
 - Tools: `dExtractor.tcl`
 - User interface: `dExtractorUI.tcl`
+
+# Contents
+## 1. [namespace \(::dEx\)](https://github.com/YujiSODE/dExtractor/wiki/namespace-(::dEx)#details-in-namespace-dex)
